@@ -95,7 +95,7 @@ runs:
       run: bash $GITHUB_ACTION_PATH/../scripts/plan-snowflake-cli-install.sh
 
     - if: ${{ steps.snow-plan.outputs.skip_uv_setup != 'true' }}
-      uses: astral-sh/setup-uv@681c641aba71e4a1c380be3ab5e12ad51f415867 #v7.1.6
+      uses: ContentSquare/astral-sh-setup-uv@approved-681c641aba71e4a1c380be3ab5e12ad51f415867 #v7.1.6
       with:
         version: "0.13.5"
 
